@@ -4,7 +4,7 @@ An interactive browser-based drum kit created as part of my learning journey thr
 
 ## 🌐 Live Preview
 
-👉 [View My Online CV](https://manelynp.github.io/Drum-Kit/)
+👉 [View My Drum-Kit](https://manelynp.github.io/Drum-Kit/)
 
 ## 🥁 About the Project
 
