@@ -2,6 +2,10 @@
 
 An interactive browser-based drum kit created as part of my learning journey through Angela Yu's Web Development Bootcamp on Udemy.
 
+## 🌐 Live Preview
+
+👉 [View My Online CV](https://manelynp.github.io/Drum-Kit/)
+
 ## 🥁 About the Project
 
 Drum Kit is a small interactive web application that allows the user to play different drum sounds using keyboard keys or by clicking the buttons on the screen.
